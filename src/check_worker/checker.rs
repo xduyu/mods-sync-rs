@@ -8,11 +8,10 @@ pub fn check_files(found_files: Vec<String>, needed_files: Vec<String>, folder: 
         if !found_files.contains(needed) {
             println!("There is no: {needed}");
 
-            // Собираем полный путь: "mods/gun1.jar"
+            // Create full path: "mods/gun1.jar"
             let file_path = format!("{folder}//{needed}");
             let _ = files_worker::downloader::download_file(&needed_links[i], file_path.as_str())
                 .expect("Something went wrong");
-            // fs::write(&file_path, "dummy content").unwrap();
             println!("Created: {file_path}");
             i+=1;
         } else {
