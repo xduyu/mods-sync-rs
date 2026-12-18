@@ -19,10 +19,9 @@ Environment Variables & Behavior Tricks
 
 
 Variable	Default	Description
-JSON_MODS_SAVE_PATH
-	configs/config_mods.json	Local path (including filename) where the manifest is saved and read from.
-URL_DOWNLOAD_JSON
-	None (Optional)	Direct link to the raw JSON manifest.
+
+JSON_MODS_SAVE_PATH="configs/config_mods.json" Local path (including filename) where the manifest is saved and read from.
+URL_DOWNLOAD_JSON=""    None (Optional)	Direct link to the raw JSON manifest.
 
 Important Nuances:
 1. Offline Mode by Default: If URL_DOWNLOAD_JSON is omitted or left empty, the app skips downloading and reads the manifest directly from JSON_MODS_SAVE_PATH on your PC.
@@ -32,20 +31,10 @@ Important Nuances:
 
 Manifest Format (config_mods.json)
 
-{
-  "files_links": [
-    "https://cdn.modrinth.com/data/.../fabric-api.jar",
-    "https://cdn.modrinth.com/data/.../sodium.jar"
-  ],
-  "files": [
-    "fabric-api.jar",
-    "sodium.jar"
-  ]
-}
+<img width="586" height="291" alt="image" src="https://github.com/user-attachments/assets/4db9291b-326d-41ad-9383-9c3deb5c8396" />
 Note: files and files_links must match by index and length.
 
 Build & Run
-
 
 Development
 
