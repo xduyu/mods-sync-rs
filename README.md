@@ -11,7 +11,7 @@ Features
 Configuration (.env)
 
 Create a .env file in the project root (next to the executable or Cargo.toml):
-env
+
 JSON_MODS_SAVE_PATH=configs/config_mods.json
 URL_DOWNLOAD_JSON=https://your-host.example/config_mods.json
 
@@ -32,7 +32,6 @@ Important Nuances:
 
 Manifest Format (config_mods.json)
 
-json
 {
   "files_links": [
     "https://cdn.modrinth.com/data/.../fabric-api.jar",
