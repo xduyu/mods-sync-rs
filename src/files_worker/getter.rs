@@ -1,5 +1,4 @@
 use std::{env, fs};
-// use std::path::Path;
 use serde::Deserialize;
 use crate::files_worker::json_worker::get_json;
 
@@ -8,6 +7,7 @@ struct Config {
     files_links: Vec<String>,
     files: Vec<String>,
 }
+
 pub fn get_needed_files() -> (Vec<String>, Vec<String>) {
     let mut files_links: Vec<String> = Vec::new();
     let mut files: Vec<String> = Vec::new();
@@ -18,11 +18,13 @@ pub fn get_needed_files() -> (Vec<String>, Vec<String>) {
 
     let contents = fs::read_to_string(downloaded_path).expect("Something went wrong reading the file");
     let config: Config = serde_json::from_str(&contents).unwrap();
+    
     for file in config.files {
         files.push(file);
     }
     for link in config.files_links {
         files_links.push(link);
     }
+    
     (files, files_links)
 }
