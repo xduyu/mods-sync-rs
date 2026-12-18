@@ -18,6 +18,7 @@ pub fn check_files(found_files: Vec<String>, needed_files: Vec<String>, folder: 
             println!("Found need file | {needed} | ");
         }
     }
+    
     for file in &found_files {
         if !needed_files.contains(file) {
             let file_path = format!("{folder}/{file}");
