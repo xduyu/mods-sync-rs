@@ -12,6 +12,5 @@ pub fn download_json(path: &str, url: &str) -> Result<String, Box<dyn std::error
     }
 
     fs::write(path, bytes)?;
-
     Ok(path.to_string())
 }
